@@ -1,0 +1,17 @@
+name: HAVOC-Stash
+version: 1.0.0
+main: eu.havocsmp.stash.HavocStashPlugin
+api-version: '1.21'
+depend: [WorldEdit]
+commands:
+  spawnstash:
+    description: Spawns or undoes a HAVOC fake stash
+    usage: /spawnstash <name>|undo
+    permission: havocstash.admin
+permissions:
+  havocstash.admin:
+    description: Allows spawning HAVOC stashes
+    default: op
+  havocstash.undo:
+    description: Allows undoing the last HAVOC stash
+    default: op
